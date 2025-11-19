@@ -1,0 +1,19 @@
+1. EC2 (Elastic Compute Cloud)
+    Used to create and manage virtual servers.
+    Example: Hosting a website or application on a virtual machine.
+
+2. S3 (Simple Storage Service)
+    Used to store and retrieve any amount of data.
+    Example: Storing images, videos, backups.
+
+3. IAM (Identity and Access Management)
+    Used to manage users, roles, and permissions securely.
+    Example: Giving access to developers based on roles.
+
+4. Route 53
+    AWS DNS service used for domain registration and routing traffic.
+    Example: Connecting your domain name to your website hosted on AWS.
+
+5. Lightsail
+    Simple and budget‑friendly service to launch preconfigured virtual private servers.
+    Example: Hosting small websites or WordPress blogs.
